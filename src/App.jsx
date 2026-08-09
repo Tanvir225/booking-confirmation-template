@@ -60,7 +60,7 @@ function App() {
     const { name, value, type } = e.target;
     setFormData(prev => ({
       ...prev,
-      [name]: type === 'number' ? parseFloat(value) || 0 : value
+      [name]: type === 'number' ? parseFloat(value) || '' : value
     }));
   };
 
@@ -411,15 +411,15 @@ function App() {
                 </label>
                 <div className="grid grid-cols-3 gap-2">
                   <div>
-                    <input type="number" name="installment1" value={formData.installment1} onChange={handleChange} min="0" max="100" className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
+                    <input type="number" name="installment1" value={formData.installment1} onChange={handleChange}   className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
                     <input type="date" name="dueDate1" value={formData.dueDate1} onChange={handleChange} className="w-full px-2 py-1.5 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-xs mt-1 outline-none" />
                   </div>
                   <div>
-                    <input type="number" name="installment2" value={formData.installment2} onChange={handleChange} min="0" max="100" className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
+                    <input type="number" name="installment2" value={formData.installment2} onChange={handleChange}   className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
                     <input type="date" name="dueDate2" value={formData.dueDate2} onChange={handleChange} className="w-full px-2 py-1.5 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-xs mt-1 outline-none" />
                   </div>
                   <div>
-                    <input type="number" name="installment3" value={formData.installment3} onChange={handleChange} min="0" max="100" className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
+                    <input type="number" name="installment3" value={formData.installment3} onChange={handleChange}   className="w-full px-2 py-2 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-center text-sm outline-none" placeholder="%" />
                     <input type="date" name="dueDate3" value={formData.dueDate3} onChange={handleChange} className="w-full px-2 py-1.5 border border-[#e2dad2] rounded-xl bg-[#faf8f6] text-xs mt-1 outline-none" />
                   </div>
                 </div>
@@ -631,7 +631,7 @@ function App() {
                               <div><span className="text-slate-700">A/C No  : </span> <span className="font-semibold text-slate-900">007-046931-011</span></div>
                               <div><span className="text-slate-700">Swift : </span> <span className="font-semibold text-slate-900">HSBCBDDH</span></div>
                               <div><span className="text-slate-700">Routing : </span> <span className="font-semibold text-slate-900">115264636</span></div>
-                              <div><span className="text-slate-700">Method : </span> <span className="font-semibold text-red-800">RTGS / Payorder</span></div>
+                              <div><span className="text-slate-700">Method : </span> <span className="font-semibold text-red-800">RTGS / Payorder / NPSB / CASH</span></div>
                               <div className="col-span-2 mt-0.5"><span className="text-slate-700">Branch  : </span> <span className="text-slate-900">Uttara Branch, Giant Business Tower, Dhaka, Bangladesh</span></div>
                             </div>
                           </div>
@@ -701,6 +701,21 @@ function App() {
         </div>
       </div>
     </div>
+
+
+    // <div className="min-h-screen flex bg-black flex-col items-center justify-center bg-black-50 px-4">
+    //   <h1 className="text-9xl font-extrabold text-teal-400">404</h1>
+    //   <h2 className="mt-4 text-2xl md:text-3xl font-bold text-teal-300">
+    //     Oops! Page not found
+    //   </h2>
+    //   <p className="mt-2 text-gray-300 text-center max-w-md animate-pulse">
+    //     The page you are looking for doesn't exist.
+    //   </p>
+
+
+    // </div>
+
+
   );
 }
 
