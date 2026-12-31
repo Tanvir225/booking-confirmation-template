@@ -14,15 +14,15 @@ function App() {
     flightNumber: '674',
     routeFrom: 'DAC',
     routeTo: 'JED',
-    departureTime: '17:30',
-    arrivalTime: '21:15',
+    departureTime: '17:00',
+    arrivalTime: '23:45',
     // Return Segment
     returnTravelDate: '',
     returnFlightNumber: '673',
-    returnRouteFrom: 'JED',
+    returnRouteFrom: 'MED',
     returnRouteTo: 'DAC',
     returnDepartureTime: '06:15',
-    returnArrivalTime: '16:00',
+    returnArrivalTime: '15:30',
 
     seats: '',
     farePerPax: '',
@@ -170,6 +170,7 @@ function App() {
             <img src="/flynas-circle.png" alt="logo" className="w-10 h-10" />
             Flynas · Booking Generator
           </h1>
+        
         </div>
 
         {/* Grid */}
